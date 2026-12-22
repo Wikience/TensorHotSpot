@@ -1,0 +1,29 @@
+Copernicus Sentinel-2 Level-2A
+
+Contains modified Copernicus Sentinel data (2026).
+
+Files
+  rois_nbr_30d/, rois_nbr_90d/, rois_14d/
+      Windows of bands B8A and B12 of Sentinel-2 L2A products for the regions of interest of
+      the paper, read from the Cloud Optimized GeoTIFFs of the sentinel-2-l2a collection of
+      Microsoft Planetary Computer. The windows are cropped to the regions of interest and,
+      for regions wider than 256 pixels, resampled to at most 256 pixels per side; the pixel
+      values are unchanged digital numbers of the products. See README.md in this folder.
+
+Source
+  Copernicus Sentinel-2 mission, European Space Agency (ESA), European Union Copernicus programme.
+  Accessed through Microsoft Planetary Computer:
+  https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a
+  STAC API: https://planetarycomputer.microsoft.com/api/stac/v1 (collection sentinel-2-l2a)
+
+Terms of use
+  Legal notice on the use of Copernicus Sentinel Data and Service Information:
+  https://sentinels.copernicus.eu/documents/247904/690755/Sentinel_Data_Legal_Notice
+  "users shall have a free, full and open access to Copernicus Sentinel Data and Service
+  Information without any express or implied warranty, including as regards quality and
+  suitability for any purpose." EU law grants free access for reproduction, distribution,
+  communication to the public, and adaptation, modification and combination with other data.
+  Where the data have been adapted or modified, the notice "Contains modified Copernicus
+  Sentinel data [Year]" is required.
+
+The asset URLs in the metadata are unsigned; Planetary Computer access tokens are not included.

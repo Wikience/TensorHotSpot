@@ -1,0 +1,4 @@
+latitude,longitude,scan,track,acq_date,acq_time,acquire_time,satellite,instrument,daynight
+30.32018,-91.22632,0.41,0.37,2026-11-01,805,2026-11-01 08:05:00,N20,VIIRS,N
+30.32733,-91.24228,0.39,0.36,2026-10-30,746,2026-10-30 07:46:00,N21,VIIRS,N
+30.32343,-91.2389,0.39,0.36,2026-10-30,746,2026-10-30 07:46:00,N21,VIIRS,N

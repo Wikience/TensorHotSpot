@@ -1,0 +1,17 @@
+method,stage,seconds,days,n_det,n_loc,n_obj,run
+detector,features,11.17,30,43220,17808.0,,
+detector,dbscan+sentinel2_nbr,1395.56,30,43220,3161.0,,
+detector,attach_nbr,0.94,30,43220,17808.0,,
+detector,model,30.67,30,43220,17808.0,,
+detector_nonbr,model,30.9,30,43220,17808.0,,
+detector,features,42.59,90,263778,63527.0,,
+detector,dbscan+sentinel2_nbr,8265.95,90,263778,8039.0,,
+detector,attach_nbr,9.08,90,263778,63527.0,,
+detector,model,76.22,90,263778,63527.0,,
+detector_nonbr,model,74.68,90,263778,63527.0,,
+rf,features+model,54.82,30,85384,33329.0,,
+ma2024,objects+features,133.77,93,285078,,24840.0,archive
+ma2024,rules,0.0,93,285078,,24840.0,archive
+ma2024,rules,0.0,93,285078,,24840.0,archive_scaled
+ma2024,objects+features,17.73,30,43220,,6098.0,window
+ma2024,rules,0.0,30,43220,,6098.0,window

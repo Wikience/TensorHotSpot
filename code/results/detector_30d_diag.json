@@ -1,0 +1,55 @@
+{
+ "ranks": [
+  8,
+  8,
+  4
+ ],
+ "n_features_rf": 19,
+ "nbr_used": true,
+ "nbr_known": 9404,
+ "n_locations": 17808,
+ "n_seed_industrial": 316,
+ "n_seed_fire": 3748,
+ "industrial_cluster": 0,
+ "cluster_profile": [
+  {
+   "cluster": 0,
+   "n_locations": 3865,
+   "pos_seed_rate": 0.08175937904269082,
+   "neg_seed_rate": 0.31875808538163003,
+   "n_days": 3.7754204398447606,
+   "longest_streak": 2.0683053040103494,
+   "night_ratio_mean": 0.5163662660722146,
+   "sporadicity": 0.4633091437315105,
+   "cluster_score": 1.2137213166684118
+  },
+  {
+   "cluster": 1,
+   "n_locations": 2663,
+   "pos_seed_rate": 0.0,
+   "neg_seed_rate": 0.25760420578295157,
+   "n_days": 1.0615846789335337,
+   "longest_streak": 1.0615846789335337,
+   "night_ratio_mean": 0.18299209031465885,
+   "sporadicity": 0.03032294403292809,
+   "cluster_score": 0.22072060393320486
+  },
+  {
+   "cluster": 2,
+   "n_locations": 11280,
+   "pos_seed_rate": 0.0,
+   "neg_seed_rate": 0.1622340425531915,
+   "n_days": 1.0,
+   "longest_streak": 1.0,
+   "night_ratio_mean": 0.22579491725768322,
+   "sporadicity": 0.0,
+   "cluster_score": 0.3695463947990544
+  }
+ ],
+ "core_norm": 1144.7655392238682,
+ "silhouette_candidates": 0.1649996348408524,
+ "silhouette_s": 0.24,
+ "start": "2026-10-03",
+ "end": "2026-11-01",
+ "n_industrial": 566
+}

@@ -1,0 +1,38 @@
+Reference databases of stationary sources and country boundaries
+
+gppd_north_america.csv
+  Global Power Plant Database v1.3.0, rows inside the study region (11,534 of 34,936 plants),
+  all columns and values unchanged.
+  Source: World Resources Institute, https://datasets.wri.org/datasets/global-power-plant-database
+          https://github.com/wri/global-power-plant-database
+  License: Creative Commons Attribution 4.0 International (CC BY 4.0),
+           https://creativecommons.org/licenses/by/4.0/
+  Changes: regional subset (see make_regional_subsets.py).
+  Citation: Global Energy Observatory, Google, KTH Royal Institute of Technology in Stockholm,
+            Enipedia, World Resources Institute. 2021. Global Power Plant Database version 1.3.0.
+            Accessed through https://datasets.wri.org/datasets/global-power-plant-database.
+
+worldbank_flares_north_america.csv
+  Flare volume estimates by individual flare location, 2012-2025 (sheet "Dashboard_file" of
+  Flare-Volume-Estimates-by-individual-Flare-Location-2012-2025.xlsx), rows inside the study
+  region (189,994 of 383,544 rows), all columns unchanged, written as CSV.
+  Source: World Bank, Global Flaring and Methane Reduction Partnership (GFMR),
+          https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data
+  Attribution and data sources (as stated by the World Bank): Flare gas volumes - NOAA, the
+          Payne Institute at the Colorado School of Mines, World Bank/GFMR.
+  Terms: the source page and the file state no license. World Bank datasets listed in the
+          World Bank Data Catalog are provided under CC BY 4.0 unless labeled otherwise
+          (https://www.worldbank.org/ext/en/legal/terms-conditions/datasets); this file has no
+          Data Catalog entry of its own, and the flare detections are produced by the Earth
+          Observation Group, Payne Institute for Public Policy, Colorado School of Mines.
+  Disclaimer of the source: "GFMR and the World Bank are not responsible for any errors,
+          omissions, or for the results obtained from the use of this information."
+
+ne_50m_admin_0_countries.geojson
+  Natural Earth 1:50m Cultural Vectors, Admin 0 - Countries (unchanged).
+  Source: https://www.naturalearthdata.com/
+  Terms: public domain, https://www.naturalearthdata.com/about/terms-of-use/
+  Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com.
+
+The global source files are not included. make_regional_subsets.py documents how the regional
+files were produced from them; it is not part of the analysis pipeline.

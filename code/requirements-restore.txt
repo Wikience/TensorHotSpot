@@ -1,0 +1,5 @@
+# (c) A. Trunina, R.A. Rodriges Zalipynis
+-r requirements.txt
+rasterio==1.5.2
+pystac-client==0.9.1
+planetary-computer==1.0.0

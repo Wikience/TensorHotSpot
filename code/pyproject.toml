@@ -1,0 +1,18 @@
+# (c) A. Trunina, R.A. Rodriges Zalipynis
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firms-static-sources"
+version = "1.1.0"
+description = "Detection of stationary heat sources from NASA FIRMS VIIRS active-fire detections"
+requires-python = ">=3.11"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "shapely"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

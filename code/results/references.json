@@ -1,0 +1,62 @@
+{
+ "gppd_combustion": 4240,
+ "gppd_by_country": {
+  "USA": 3771,
+  "CAN": 216,
+  "MEX": 150,
+  "GTM": 39,
+  "CUB": 11,
+  "HND": 11,
+  "NIC": 11,
+  "DOM": 8,
+  "PAN": 6,
+  "TTO": 6,
+  "JAM": 5,
+  "CRI": 3,
+  "SLV": 2,
+  "FRA": 1
+ },
+ "gppd_by_fuel": {
+  "Gas": 1965,
+  "Oil": 963,
+  "Waste": 546,
+  "Biomass": 344,
+  "Coal": 312,
+  "Nuclear": 65,
+  "Cogeneration": 34,
+  "Petcoke": 11
+ },
+ "flare_rows": 189994,
+ "flare_sites": 13571,
+ "flare_by_country": {
+  "United States": 11630,
+  "Canada": 1570,
+  "Mexico": 319,
+  "Trinidad and Tobago": 26,
+  "Cuba": 16,
+  "Guatemala": 4,
+  "Venezuela": 3,
+  "Panama": 2,
+  "Belize": 1
+ },
+ "gppd_all_in_region": 11534,
+ "gppd_all_by_country": {
+  "USA": 9826,
+  "CAN": 1159,
+  "MEX": 277,
+  "GTM": 76,
+  "HND": 40,
+  "FRA": 31,
+  "CRI": 27,
+  "PAN": 17,
+  "SLV": 16,
+  "NIC": 16,
+  "DOM": 15,
+  "CUB": 14,
+  "JAM": 10,
+  "TTO": 6,
+  "NLD": 2,
+  "LCA": 1,
+  "GBR": 1
+ }
+}

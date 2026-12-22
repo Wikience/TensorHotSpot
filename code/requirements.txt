@@ -1,0 +1,8 @@
+# (c) A. Trunina, R.A. Rodriges Zalipynis
+# Exact versions used for the outputs in results/ (Python 3.13.5, Debian 13).
+numpy==2.5.4
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+shapely==2.2.0
+pytest==9.2.0

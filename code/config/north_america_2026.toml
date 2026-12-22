@@ -1,0 +1,66 @@
+# (c) A. Trunina, R.A. Rodriges Zalipynis
+# All inputs are read from the local data/ folder of the repository; nothing is downloaded.
+[paths]
+work = ".."
+firms_csv = "data/firms/na_VIIRS_SNPP_NRT_2026-08-01_2026-11-02.csv"
+firms_point_checks = "data/firms/point_checks"
+countries = "data/references/ne_50m_admin_0_countries.geojson"
+gppd = "data/references/gppd_north_america.csv"
+flares = "data/references/worldbank_flares_north_america.csv"
+sentinel2 = "data/sentinel2"
+lists = "lists"
+map = "map"
+# Fresh runs write here (relative to code/). The outputs reported in the paper are kept
+# unchanged in code/results/ and are used for comparison.
+results = "output"
+
+[firms]
+source = "VIIRS_SNPP_NRT"
+bbox = [-180.0, 7.0, -10.0, 84.0]
+download_start = "2026-08-01"
+download_end = "2026-11-02"
+region_buffer_deg = 0.7
+
+[period]
+end = "2026-11-01"
+days = 30
+windows = [30, 60, 90]
+rf_period2_end = "2026-10-02"
+archive_start = "2026-08-01"
+
+[detector]
+spatial_eps_deg = 0.02
+ranks = [8, 8, 4]
+hooi_iters = 5
+n_components = 3
+alpha = 0.75
+tau = 0.60
+short_penalty = 0.65
+seed = 42
+
+[tucker_experiments]
+ranks_table = [10, 7, 3]
+hooi_iters_table = 5
+rank_grid = [[5, 5, 2], [8, 5, 2], [8, 7, 3], [10, 7, 3], [12, 10, 4]]
+hooi_iters_grid = 3
+hooi_iters_window = 3
+
+[validation]
+radius_km = 5.0
+ks = [10, 20, 50, 100]
+site_eps_km = 5.0
+
+[dbscan_rois]
+days = 14
+eps_km = 2.0
+min_samples = 3
+buffer_km = 2.0
+max_side_km = 50.0
+max_cloud = 10
+
+[nbr_feature]
+eps_km = 2.0
+min_samples = 3
+buffer_km = 2.0
+max_side_km = 50.0
+max_cloud = 10

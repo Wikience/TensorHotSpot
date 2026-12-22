@@ -1,0 +1,41 @@
+NASA Fire Information for Resource Management System (FIRMS)
+
+Files
+  na_VIIRS_SNPP_NRT_2026-08-01_2026-11-02.csv
+      VIIRS S-NPP 375 m Near Real-Time active fire product VNP14IMGTDL_NRT (version 2.0NRT),
+      bounding box 180W-10W, 7N-84N, August 1 - November 2, 2026, downloaded on November 15, 2026
+      through the FIRMS Area API (https://firms.modaps.eosdis.nasa.gov/api/area/).
+      doi:10.5067/FIRMS/VIIRS/VNP14IMGT_NRT.002
+  point_checks/VIIRS_SNPP_SP_*.csv
+      VIIRS S-NPP 375 m standard-processing active fire archive (VNP14IMG, collection 2),
+      obtained through the FIRMS API on November 15, 2026. doi:10.5067/VIIRS/VNP14IMG.002
+  point_checks/STA_*.csv
+      FIRMS Static Thermal Anomalies (STA) layer, provided by FIRMS in experimental mode,
+      obtained through the FIRMS API on November 15, 2026.
+
+Source
+  https://firms.modaps.eosdis.nasa.gov/
+
+Terms of use
+  NASA data are provided under an open data policy without restriction on use
+  (NASA metadata for VNP14IMGTDL_NRT: use constraints "None", access constraints "No constraints").
+  LANCE/FIRMS data passed to third parties must be accompanied by the LANCE disclaimer:
+  https://www.earthdata.nasa.gov/data/projects/lance/disclaimer
+  NASA FIRMS accepts no responsibility for the accuracy and comprehensiveness of the
+  industrial/natural heat source data of the STA layer.
+
+Acknowledgment
+  We acknowledge the use of data and/or imagery from NASA's Fire Information for Resource
+  Management System (FIRMS) (https://earthdata.nasa.gov/firms), part of NASA's Land, Atmosphere
+  Near real-time Capability for Earth observations (LANCE) (https://earthdata.nasa.gov/lance)
+  and NASA's Earth Science Data and Information System (ESDIS).
+
+Citation of the product
+  NRT VIIRS 375 m Active Fire product VNP14IMGT distributed from NASA FIRMS. Available on-line
+  https://earthdata.nasa.gov/firms. doi:10.5067/FIRMS/VIIRS/VNP14IMGT_NRT.002
+  Schroeder W, Oliva P, Giglio L, Csiszar IA. The New VIIRS 375 m active fire detection data
+  product: algorithm description and initial assessment. Remote Sens Environ. 2014;143:85-96.
+  doi:10.1016/j.rse.2013.12.008
+
+The files are copies of the responses as delivered by FIRMS (the Area API responses were
+concatenated and exact duplicate rows removed). See README.md in this folder.

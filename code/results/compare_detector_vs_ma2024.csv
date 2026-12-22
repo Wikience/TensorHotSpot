@@ -1,0 +1,7 @@
+ours,theirs,ours_sites,theirs_sites,ours_also_theirs,theirs_also_ours,only_ours,only_theirs,only_ours_matched,only_theirs_matched,both_matched_ours
+detector_30d,ma2024_archive,365,72,59,60,306,12,155,10,34
+detector_30d,ma2024_archive_scaled,365,336,231,231,134,105,63,70,126
+detector_30d,ma2024_window,365,61,61,61,304,0,164,0,25
+detector_90d,ma2024_archive,757,72,69,71,688,1,266,1,43
+detector_90d,ma2024_archive_scaled,757,336,309,311,448,25,128,17,181
+detector_90d,ma2024_window,757,61,61,61,696,0,284,0,25
